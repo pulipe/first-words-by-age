@@ -1,0 +1,17 @@
+{
+  "upload_type": "dataset",
+  "title": "First words by age (American English, 98 words)",
+  "creators": [{ "name": "Pulipe Tech" }],
+  "version": "1.0.0",
+  "publication_date": "2026-12-16",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["first words", "vocabulary development", "toddlers", "language development", "MacArthur-Bates CDI", "Wordbank", "word learning", "child development"],
+  "description": "<p>For 98 common first words in American English: the percent of children aged 17 to 19, 23 to 25 and 28 to 30 months who say each word, as reported by a parent, and the month by which half of children say it. Two studies side by side (2,169 and 1,408 checklists), worked out from <a href=\"https://langcog.github.io/wordbank-datapage/\">Wordbank</a> data.</p><p>Web page with the same numbers, charts and method: <a href=\"https://wibbo.app/first-words-by-age/\">wibbo.app/first-words-by-age</a>.</p><p>Parents ticked the words; nobody tested the children. It describes a group and cannot say whether one child is on track. Method and limits are in README.md.</p><p>Made by <a href=\"https://wibbo.app\">Wibbo</a>, from Pulipe Tech.</p>",
+  "related_identifiers": [
+    { "identifier": "https://wibbo.app/first-words-by-age/", "relation": "isDocumentedBy", "resource_type": "other" },
+    { "identifier": "10.1017/S0305000916000209", "relation": "isDerivedFrom", "resource_type": "publication-article" },
+    { "identifier": "https://github.com/langcog/wordbank", "relation": "isDerivedFrom", "resource_type": "dataset" }
+  ]
+}
